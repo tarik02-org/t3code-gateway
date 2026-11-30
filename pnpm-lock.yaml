@@ -184,8 +184,8 @@ settings:
 catalogs:
   default:
     '@effect/sql-sqlite-node':
-      specifier: 4.1.6
-      version: 4.1.6
+      specifier: 4.1.7
+      version: 4.1.7
     '@effect/tsgo':
       specifier: 0.73.7
       version: 0.73.7
@@ -218,10 +218,10 @@ catalogs:
       version: 1.8.0
 
 overrides:
-  '@effect/platform-node': 4.1.6
-  '@effect/platform-node-shared': 4.1.6
+  '@effect/platform-node': 4.1.7
+  '@effect/platform-node-shared': 4.1.7
   '@types/node': 24.19.4
-  effect: 4.1.6
+  effect: 4.1.7
   vite: npm:@voidzero-dev/vite-plus-core@8.3.8001
   yaml: ^2.9.1
 
@@ -250,8 +250,8 @@ importers:
   packages/contracts:
     dependencies:
       effect:
-        specifier: 4.1.6
-        version: 4.1.6
+        specifier: 4.1.7
+        version: 4.1.7
     devDependencies:
       vite-plus:
         specifier: 'catalog:'
@@ -260,17 +260,17 @@ importers:
   packages/screenshots:
     dependencies:
       '@effect/platform-node':
-        specifier: 4.1.6
-        version: 4.1.6(effect@4.1.6)(redis@6.4.0)
+        specifier: 4.1.7
+        version: 4.1.7(effect@4.1.7)(redis@6.4.0)
       '@t3code-gateway/contracts':
         specifier: workspace:*
         version: link:../contracts
       effect:
-        specifier: 4.1.6
-        version: 4.1.6
+        specifier: 4.1.7
+        version: 4.1.7
       effect-playwright:
         specifier: file:vendor/effect-playwright-0.5.0-pr19-f0eb2bbe.tgz
-        version: file:packages/screenshots/vendor/effect-playwright-0.5.0-pr19-f0eb2bbe.tgz(effect@4.1.6)
+        version: file:packages/screenshots/vendor/effect-playwright-0.5.0-pr19-f0eb2bbe.tgz(effect@4.1.7)
     devDependencies:
       '@types/node':
         specifier: 24.19.4
@@ -282,11 +282,11 @@ importers:
   packages/server:
     dependencies:
       '@effect/platform-node':
-        specifier: 4.1.6
-        version: 4.1.6(effect@4.1.6)(redis@6.4.0)
+        specifier: 4.1.7
+        version: 4.1.7(effect@4.1.7)(redis@6.4.0)
       '@effect/sql-sqlite-node':
         specifier: 'catalog:'
-        version: 4.1.6(effect@4.1.6)
+        version: 4.1.7(effect@4.1.7)
       '@modelcontextprotocol/sdk':
         specifier: ^1.32.2
         version: 1.32.2(supports-color@7.2.0)(zod@4.6.7)
@@ -295,10 +295,10 @@ importers:
         version: link:../contracts
       drizzle-orm:
         specifier: 1.0.0-rc.6
-        version: 1.0.0-rc.6(@effect/sql-sqlite-node@4.1.6(effect@4.1.6))(effect@4.1.6)(zod@4.6.7)
+        version: 1.0.0-rc.6(@effect/sql-sqlite-node@4.1.7(effect@4.1.7))(effect@4.1.7)(zod@4.6.7)
       effect:
-        specifier: 4.1.6
-        version: 4.1.6
+        specifier: 4.1.7
+        version: 4.1.7
       fflate:
         specifier: ^0.8.3
         version: 0.8.3
@@ -314,7 +314,7 @@ importers:
         version: 24.19.4
       drizzle-kit:
         specifier: 1.0.0-rc.6
-        version: 1.0.0-rc.6(drizzle-orm@1.0.0-rc.6(@effect/sql-sqlite-node@4.1.6(effect@4.1.6))(effect@4.1.6)(zod@4.6.7))
+        version: 1.0.0-rc.6(drizzle-orm@1.0.0-rc.6(@effect/sql-sqlite-node@4.1.7(effect@4.1.7))(effect@4.1.7)(zod@4.6.7))
       vite-plus:
         specifier: 'catalog:'
         version: 1.8.0(@types/node@24.19.4)(@vitest/ui@5.1.1)(jiti@2.7.0)(typescript@7.0.2)(yaml@2.9.1)
@@ -340,8 +340,8 @@ importers:
         specifier: ^0.7.1
         version: 0.7.1
       effect:
-        specifier: 4.1.6
-        version: 4.1.6
+        specifier: 4.1.7
+        version: 4.1.7
       lucide-react:
         specifier: ^1.81.0
         version: 1.81.0(@types/react@19.3.3)(react@19.3.1)
@@ -568,23 +568,23 @@ packages:
     resolution: {integrity: sha512-ooWCrlZP11i8GImSjTHYHLkvFDP48nS4+204nGb1RiX/WXYHmJA2III9/e2DWVabCESdW7hBAEzHRqUn9OUVvQ==}
     engines: {node: '>=0.1.90'}
 
-  '@effect/platform-node-shared@4.1.6':
-    resolution: {integrity: sha512-RWKHX5TEZet2KC/NlBu5prBkZT30m6h8YTSWfJM0wIw0BNMkfEzCuH6N5HOw8mUudclWp5z1XTzsZ7xg0h+6Qw==}
+  '@effect/platform-node-shared@4.1.7':
+    resolution: {integrity: sha512-EDnlB5zL6EW0ahVAeQAUtpuMHc/0yruMLKBsX3nC4Zn3PuG4McWv2A6Rvdk2OUSFM/OFTCclt3sKWNCvk3pEUw==}
     engines: {node: '>=22.19.0'}
     peerDependencies:
-      effect: 4.1.6
+      effect: 4.1.7
 
-  '@effect/platform-node@4.1.6':
-    resolution: {integrity: sha512-DNHzWIRARCCoK6Ez5MOqJ6H81e5FbQecH8GY41ftJGqATENUOVOLkT1iNgxBt6zPi36iF1EpraBen+MjKUqHpw==}
+  '@effect/platform-node@4.1.7':
+    resolution: {integrity: sha512-+hWmfkd5QtfeDKdCnyf+Vs/XK6lnNCfwXWMXWb6YOAyhAQC6qBvHNR5Tx6Lkk8l33eL8xAalHexXF64jL8ABiQ==}
     engines: {node: '>=22.19.0'}
     peerDependencies:
-      effect: 4.1.6
+      effect: 4.1.7
       redis: '>=5.1.0 <7.0.0'
 
-  '@effect/sql-sqlite-node@4.1.6':
-    resolution: {integrity: sha512-HS64cfwY5x5A+xMuePZiEkadCBGw6BYZkEfblU1JOnOBndxRrPdcmaEDGk1MHd5i0d7GqhxrPsbdTTZON08Y2Q==}
+  '@effect/sql-sqlite-node@4.1.7':
+    resolution: {integrity: sha512-xefsa1OXteTe4zJBFt0ze0B0lE7kHq6OYtyqqgACv8CzwEhuGw/0HDLrms3FbEr2ZDJn8t+HGtUQAjO5dvfcpA==}
     peerDependencies:
-      effect: 4.1.6
+      effect: 4.1.7
 
   '@effect/tsgo-darwin-arm64@0.73.7':
     resolution: {integrity: sha512-LtQMNY+PO1NSDKW4849z+QyqT6iAAedYYAJtw4FCyUex7KST5uyiBcGBJspZMoPc8c7Nplyl1BQH6fnq9v4svw==}
@@ -2734,7 +2734,7 @@ packages:
       arktype: '>=2.0.0'
       better-sqlite3: '>=9.3.0'
       bun-types: '*'
-      effect: 4.1.6
+      effect: 4.1.7
       expo-sqlite: '>=14.0.0'
       mssql: '>=11.0.1'
       mysql2: '>=2'
@@ -2855,10 +2855,10 @@ packages:
     version: 0.5.0
     hasBin: true
     peerDependencies:
-      effect: 4.1.6
+      effect: 4.1.7
 
-  effect@4.1.6:
-    resolution: {integrity: sha512-P3CxMsdcSCle/7/FnPILd9GJkNqGtduKam2LX9Xsb8LoOjmeQ9Kmsuh16JwtIthaxLyiTCOzUUt+PZsXIohl+A==}
+  effect@4.1.7:
+    resolution: {integrity: sha512-8QUe2XO3auHF5r7+bfIDWxyXlLA0sso4Sia1QYP+vrYA7qb3sq1u2eJmhyXGmKc8yZ+TY2SNxPozeMdyKmWing==}
 
   electron-to-chromium@1.5.494:
     resolution: {integrity: sha512-Tph7ohL4Xc0ft3DXElYEIVTmPI3H0MtPCTdgtz5AwWGZG6q+vMiT3IzJ3RJX/HJQ8pYzeimQyvi6SsBTOS0nyQ==}
@@ -4165,28 +4165,28 @@ snapshots:
   '@colors/colors@1.5.0':
     optional: true
 
-  '@effect/platform-node-shared@4.1.6(effect@4.1.6)':
+  '@effect/platform-node-shared@4.1.7(effect@4.1.7)':
     dependencies:
       '@types/ws': 8.18.2
-      effect: 4.1.6
+      effect: 4.1.7
       ws: 8.23.0
     transitivePeerDependencies:
       - bufferutil
       - utf-8-validate
 
-  '@effect/platform-node@4.1.6(effect@4.1.6)(redis@6.4.0)':
+  '@effect/platform-node@4.1.7(effect@4.1.7)(redis@6.4.0)':
     dependencies:
-      '@effect/platform-node-shared': 4.1.6(effect@4.1.6)
-      effect: 4.1.6
+      '@effect/platform-node-shared': 4.1.7(effect@4.1.7)
+      effect: 4.1.7
       redis: 6.4.0
       undici: 8.13.1
     transitivePeerDependencies:
       - bufferutil
       - utf-8-validate
 
-  '@effect/sql-sqlite-node@4.1.6(effect@4.1.6)':
+  '@effect/sql-sqlite-node@4.1.7(effect@4.1.7)':
     dependencies:
-      effect: 4.1.6
+      effect: 4.1.7
 
   '@effect/tsgo-darwin-arm64@0.73.7':
     optional: true
@@ -6031,14 +6031,14 @@ snapshots:
 
   dom-accessibility-api@0.5.16: {}
 
-  drizzle-kit@1.0.0-rc.6(drizzle-orm@1.0.0-rc.6(@effect/sql-sqlite-node@4.1.6(effect@4.1.6))(effect@4.1.6)(zod@4.6.7)):
+  drizzle-kit@1.0.0-rc.6(drizzle-orm@1.0.0-rc.6(@effect/sql-sqlite-node@4.1.7(effect@4.1.7))(effect@4.1.7)(zod@4.6.7)):
     optionalDependencies:
-      drizzle-orm: 1.0.0-rc.6(@effect/sql-sqlite-node@4.1.6(effect@4.1.6))(effect@4.1.6)(zod@4.6.7)
+      drizzle-orm: 1.0.0-rc.6(@effect/sql-sqlite-node@4.1.7(effect@4.1.7))(effect@4.1.7)(zod@4.6.7)
 
-  drizzle-orm@1.0.0-rc.6(@effect/sql-sqlite-node@4.1.6(effect@4.1.6))(effect@4.1.6)(zod@4.6.7):
+  drizzle-orm@1.0.0-rc.6(@effect/sql-sqlite-node@4.1.7(effect@4.1.7))(effect@4.1.7)(zod@4.6.7):
     optionalDependencies:
-      '@effect/sql-sqlite-node': 4.1.6(effect@4.1.6)
-      effect: 4.1.6
+      '@effect/sql-sqlite-node': 4.1.7(effect@4.1.7)
+      effect: 4.1.7
       zod: 4.6.7
 
   dunder-proto@1.0.1:
@@ -6049,12 +6049,12 @@ snapshots:
 
   ee-first@1.1.1: {}
 
-  effect-playwright@file:packages/screenshots/vendor/effect-playwright-0.5.0-pr19-f0eb2bbe.tgz(effect@4.1.6):
+  effect-playwright@file:packages/screenshots/vendor/effect-playwright-0.5.0-pr19-f0eb2bbe.tgz(effect@4.1.7):
     dependencies:
-      effect: 4.1.6
+      effect: 4.1.7
       playwright-core: 1.65.1
 
-  effect@4.1.6: {}
+  effect@4.1.7: {}
 
   electron-to-chromium@1.5.494: {}
 
@@ -6788,9 +6788,9 @@ snapshots:
 
   t3code-cli@0.19.0(redis@6.4.0):
     dependencies:
-      '@effect/platform-node': 4.1.6(effect@4.1.6)(redis@6.4.0)
+      '@effect/platform-node': 4.1.7(effect@4.1.7)(redis@6.4.0)
       '@napi-rs/keyring': 2.1.2
-      effect: 4.1.6
+      effect: 4.1.7
       marked: 15.0.12
       marked-terminal: 7.3.1(marked@15.0.12)
       string-width: 8.3.0
