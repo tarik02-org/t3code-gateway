@@ -24,8 +24,8 @@ const bundledReleases = [
   {
     channel: "nightly",
     // renovate: datasource=github-release-attachments depName=t3code-web-nightly packageName=tarik02-org/t3code-web-builds
-    tag: "v0.1.14-nightly.20261127.5332",
-    sha256: "0567f03cc569523724da14f7f13296831ec27cddd7c199aba3a85ad8a14857e6",
+    tag: "v0.1.14-nightly.20261129.5425",
+    sha256: "0bd89be9e2659792f70ed66deda69a61555f75b8d39cd3e066892a017b2e4807",
   },
 ] as const;
 
